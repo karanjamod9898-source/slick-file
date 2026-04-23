@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- =========================================== Header-Calsss ==============  -->
+
+    <div class="back-main-section">
+
+        <header class="header">
+            <div class="container nav-container">
+                <h1 class="slick-logo">Slick</h1>
+
+                <input type="checkbox" id="menu-toggle" class="menu-toggle">
+                <div class="nav-list">
+                    <label for="menu-toggle" class="close-btn">
+                        <i class="fa-solid fa-xmark"></i>
+                    </label>
+                    <li><a class="nav-link" href="#">Home</a></li>
+                    <li><a class="nav-link" href="#">Shop</a></li>
+                    <li><a class="nav-link" href="#">Collection</a></li>
+                    <li><a class="nav-link" href="#">Customize</a></li>
+                </div>
+
+                <div class="overlay"></div>
+
+                <div class="d-flex gap-1 slick-nav-right align-items-baseline">
+                    <div class="Slick-search">
+                        <i class="fa-solid fa-magnifying-glass" id="showSearch"></i>
+                    </div>
+                    <div class="Slick-shop">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="Slick-list" id="showSideMenu" style="cursor: pointer;">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+
+                    <label for="menu-toggle" class="nav-mobile">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </label>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-class">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-5 main-left-side">
+                        <h1>Find Your Sole Mate With Us</h1>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sint, consequuntur Adipiscing Elit,
+                            Sed Do Eiusmod.</p>
+                        <div class="main-shop-btn">
+                            <a href="#">Shop Now</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-7 main-right-side position-relative">
+                        <div class="main-right-img">
+                            <img src="./assets/imgs/main-shoes.png" alt="main-shoes" class="img-fluid">
+                        </div>
+                        <h1 class="fw-bold">ULTIMATE</h1>
+                        <div>
+                            <h3 class="text-center fw-bold">Trendy Slick Pro</h3>
+                            <p class="text-secondary text-center">$3999.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SIDE MENU -->
+    <div class="side-overlay" id="sidemenuBar"></div>
+    <div class="side-menu" id="sideMenu">
+        <span class="side-close" id="closeSide"><i class="fa fa-close"></i></span>
+        <h3>Products</h3>
+        <li>Home</li>
+        <li>Shop</li>
+        <li>Collection</li>
+        <li>Customize</li>
+    </div>
+
+    <!-- SEARCH OVERLAY -->
+    <div class="search-overlay">
+        <span class="hideBtn">
+            <i class="fa-solid fa-xmark"></i>
+        </span>
+        <div class="search-bar">
+            <form class="d-flex">
+                <input type="text" placeholder="Search Here...">
+                <button type="submit"><i class="fa fa-search"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ============================================ Slider - class ============== -->
+
+    <div class="logos">
+        <div class="logos-slide">
+
+            <div class="imgs-logos"><img src="./assets/imgs/ebay.png" alt="ebay"></div>
+            <div class="imgs-logos"><img src="./assets/imgs/amazon.png" alt="amazon"></div>
+            <div class="imgs-logos"><img src="./assets/imgs/AJIO.png" alt="ajio"></div>
+            <div class="imgs-logos"><img src="./assets/imgs/product-4-shoe.png" alt="shoe"></div>
+            <div class="imgs-logos"><img src="./assets/imgs/amazon.png" alt="amazon"></div>
+            <div class="imgs-logos"><img src="./assets/imgs/AJIO.png" alt="ajio"></div>
+
+            <!-- 2-secound -->
+
+            <div class="imgs-logos"><img src="./assets/imgs/ebay.png" alt="ebay"></div>
+            <div class="imgs-logos"><img src="./assets/imgs/amazon.png" alt="amazon"></div>
+            <div class="imgs-logos"><img src="./assets/imgs/AJIO.png" alt="ajio"></div>
+            <div class="imgs-logos"><img src="./assets/imgs/product-4-shoe.png" alt="shoe"></div>
+            <div class="imgs-logos"><img src="./assets/imgs/amazon.png" alt="amazon"></div>
+            <div class="imgs-logos"><img src="./assets/imgs/AJIO.png" alt="ajio"></div>
+        </div>
+    </div>
+
+    <!-- ============================================= Product - Class ============= -->
+
+    <div class="product-class">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 product-detalis">
+                    <p class="fw-bold">--- Our Trending Shoe</p>
+                    <h2 class="fw-bold">Most Popular Products</h2>
+                    <p>Lorem lpsum Dolor Sit Amet, <br>
+                        Consectetur Adipiscing Elit,
+                    </p>
+                    <button><a href="javascript:void(0)">Explore</a></button>
+                </div>
+                <div class="col-lg-9">
+                    <div class="swiper mySwiper-product">
+                        <div class="swiper-wrapper">
+
+                            <div class="swiper-slide position-relative">
+                                <div class="card position-relative">
+                                    <img src="./assets/imgs/shoes-product-1.png" alt="shoes-product-1"
+                                        class="img-fluid img-rotet">
+                                    <h4 class="fw-bold">Running Sport Shoe</h4>
+                                    <p class="fw-bold m-0">₹ 3999.00</p>
+                                </div>
+                                <a href="javascript:void(0)">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="card position-relative">
+                                    <img src="./assets/imgs/shoes-product-2.png" alt="shoes-product-2"
+                                        class="img-fluid img-rotet">
+                                    <h4 class="fw-bold">Running Sport Shoe</h4>
+                                    <p class="fw-bold m-0">₹ 3999.00</p>
+                                </div>
+                                <a href="javascript:void(0)">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="card position-relative">
+                                    <img src="./assets/imgs/shoes-product-3.png" alt="shoes-product-3"
+                                        class="img-fluid img-rotet">
+                                    <h4 class="fw-bold">Running Sport Shoe</h4>
+                                    <p class="fw-bold m-0">₹ 3999.00</p>
+                                </div>
+                                <a href="javascript:void(0)">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="card position-relative">
+                                    <img src="./assets/imgs/shoes-product-4.png" alt="shoes-product-4"
+                                        class="img-fluid img-rotet">
+                                    <h4 class="fw-bold">Running Sport Shoe</h4>
+                                    <p class="fw-bold m-0">₹ 3999.00</p>
+                                </div>
+                                <a href="javascript:void(0)">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================== Lead-Section -->
+
+    <div class="lead-section my-5">
+        <div class="container">
+            <div class="row mx-auto lead-back">
+
+                <div class="col-lg-7 col-md-5 p-0 lead-left position-relative">
+                    <img src="./assets/imgs/Slick.png" alt="slick-img-back" class="slick-img-back img-fluid">
+                    <img src="./assets/imgs/lags.png" alt="Specialists-Docter" class="img-fluid lead-img">
+                </div>
+
+                <!-- --right  -->
+                <div class="col-lg-5 col-md-7 lead-right position-relative ">
+                    <h1>Are you ready to lead the way</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur <br> adipiscing elit, sed do.</p>
+
+                    <a href="javascript:void(0);" class="btn book-appoinment mt-3">Explore<i
+                            class="fa-solid fa-phone ps-2"></i>
+                    </a>
+                    <div class="swiper mySwiper-lead">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide lead-slider">
+                                <img src="./assets/imgs/shoes-product-1.png" alt="Shoe-1" class="img-fluid">
+                            </div>
+                            <div class="swiper-slide lead-slider">
+                                <img src="./assets/imgs/shoes-product-2.png" alt="Shoe-2" class="img-fluid">
+                            </div>
+                            <div class="swiper-slide lead-slider">
+                                <img src="./assets/imgs/shoes-product-3.png" alt="Shoe-3" class="img-fluid">
+                            </div>
+                            <div class="swiper-slide lead-slider">
+                                <img src="./assets/imgs/shoes-product-4.png" alt="Shoe-4" class="img-fluid">
+                            </div>
+                            <div class="swiper-slide lead-slider">
+                                <img src="./assets/imgs/product-1-shoe.png" alt="Shoe-5" class="img-fluid">
+                            </div>
+
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== Best -Selling-Products=========== -->
+
+    <div class="best-selling">
+        <div class="container">
+            <div class="row text-center">
+                <h1>--- Best Selling ---</h1>
+
+                <div class="best-selling-btns row mx-auto justify-content-center">
+                    <button class="active" data-name="all">All</button>
+                    <button data-name="men">Men</button>
+                    <button data-name="women">Women</button>
+                    <button data-name="boy">Boy</button>
+                    <button data-name="child">Child</button>
+                </div>
+            </div>
+
+            <div class="row card-emp g-4">
+
+                <div class="col-lg-4 col-md-6 Product-card">
+                    <div class="card rounded-2 Product-free shadow" data-name="men">
+                        <div class="member-img">
+                            <h5>New</h5>
+                            <a href="javascript:void(0)">
+                                <img src="./assets/imgs/product-1-shoe.png" alt="Product1" class="img-fluid">
+                                <i class="fa-solid fa-heart heart"></i>
+                            </a>
+                        </div>
+                        <ul class="position-relative">
+                            <h5 class="pt-3">Slick formal sneaker shoe</h5>
+                            <div class="d-flex">
+                                <p class="pe-3">$2999.00</p>
+                                <del>$4999.00</del>
+                            </div>
+                            <div class="product-btn-class">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 Product-card">
+                    <div class="card rounded-2 Product-free shadow" data-name="men">
+                        <div class="member-img">
+                            <h5>New</h5>
+                            <a href="javascript:void(0)">
+                                <img src="./assets/imgs/product-2-shoe.png" alt="Product2" class="img-fluid">
+                                <i class="fa-solid fa-heart heart"></i>
+                            </a>
+                        </div>
+                        <ul class="position-relative">
+                            <h5 class="pt-3">Slick casual sneaker shoe</h5>
+                            <div class="d-flex">
+                                <p class="pe-3">$3999.00</p>
+                                <del>$4999.00</del>
+                            </div>
+                            <div class="product-btn-class">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 Product-card">
+                    <div class="card rounded-2 Product-free shadow" data-name="women">
+                        <div class="member-img">
+                            <h5>New</h5>
+                            <a href="javascript:void(0)">
+                                <img src="./assets/imgs/product-3-shoe.png" alt="Product3" class="img-fluid">
+                                <i class="fa-solid fa-heart heart"></i>
+                            </a>
+                        </div>
+                        <ul class="position-relative">
+                            <h5 class="pt-3">Slick Sneker Shoe</h5>
+                            <div class="d-flex">
+                                <p class="pe-3">$2499.00</p>
+                                <del>$4999.00</del>
+                            </div>
+                            <div class="product-btn-class">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 Product-card">
+                    <div class="card rounded-2 Product-free shadow" data-name="women">
+                        <div class="member-img">
+                            <h5>New</h5>
+                            <a href="javascript:void(0)">
+                                <img src="./assets/imgs/product-4-shoe.png" alt="Product4" class="img-fluid">
+                                <i class="fa-solid fa-heart heart"></i>
+                            </a>
+                        </div>
+                        <ul class="position-relative">
+                            <h5 class="pt-3">Slick sneaker shoe</h5>
+                            <div class="d-flex">
+                                <p class="pe-3">$2999.00</p>
+                                <del>$4999.00</del>
+                            </div>
+                            <div class="product-btn-class">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 Product-card">
+                    <div class="card rounded-2 Product-free shadow" data-name="child">
+                        <div class="member-img">
+                            <h5>New</h5>
+                            <a href="javascript:void(0)">
+                                <img src="./assets/imgs/product-5-shoe.png" alt="Product5" class="img-fluid">
+                                <i class="fa-solid fa-heart heart"></i>
+                            </a>
+                        </div>
+                        <ul class="position-relative">
+                            <h5 class="pt-3">Slick trendy sneaker shoe</h5>
+                            <div class="d-flex">
+                                <p class="pe-3">$2799.00</p>
+                                <del>$4999.00</del>
+                            </div>
+                            <div class="product-btn-class">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 Product-card">
+                    <div class="card rounded-2 Product-free shadow" data-name="boy">
+                        <div class="member-img">
+                            <h5>New</h5>
+                            <a href="javascript:void(0)">
+                                <img src="./assets/imgs/product-6-shoe.png" alt="Product6" class="img-fluid">
+                                <i class="fa-solid fa-heart heart"></i>
+                            </a>
+                        </div>
+                        <ul class="position-relative">
+                            <h5 class="pt-3">Slick canvas shoe</h5>
+                            <div class="d-flex">
+                                <p class="pe-3">$1999.00</p>
+                                <del>$4999.00</del>
+                            </div>
+                            <div class="product-btn-class">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 Product-card">
+                    <div class="card rounded-2 Product-free shadow" data-name="boy">
+                        <div class="member-img">
+                            <h5>New</h5>
+                            <a href="javascript:void(0)">
+                                <img src="./assets/imgs/main-shoes.png" alt="Product7" class="img-fluid">
+                                <i class="fa-solid fa-heart heart"></i>
+                            </a>
+                        </div>
+                        <ul class="position-relative">
+                            <h5 class="pt-3">Slick canvas shoe</h5>
+                            <div class="d-flex">
+                                <p class="pe-3">$1999.00</p>
+                                <del>$4999.00</del>
+                            </div>
+                            <div class="product-btn-class">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 Product-card">
+                    <div class="card rounded-2 Product-free shadow" data-name="men">
+                        <div class="member-img">
+                            <h5>New</h5>
+                            <a href="javascript:void(0)">
+                                <img src="./assets/imgs/shoes-product-2.png" alt="Product8" class="img-fluid">
+                                <i class="fa-solid fa-heart heart"></i>
+                            </a>
+                        </div>
+                        <ul class="position-relative">
+                            <h5 class="pt-3">Slick sneaker shoe</h5>
+                            <div class="d-flex">
+                                <p class="pe-3">$2999.00</p>
+                                <del>$4999.00</del>
+                            </div>
+                            <div class="product-btn-class">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 Product-card">
+                    <div class="card rounded-2 Product-free shadow" data-name="women">
+                        <div class="member-img">
+                            <h5>New</h5>
+                            <a href="javascript:void(0)">
+                                <img src="./assets/imgs/shoes-product-1.png" alt="Product9" class="img-fluid">
+                                <i class="fa-solid fa-heart heart"></i>
+                            </a>
+                        </div>
+                        <ul class="position-relative">
+                            <h5 class="pt-3">Slick sneaker shoe</h5>
+                            <div class="d-flex">
+                                <p class="pe-3">$2999.00</p>
+                                <del>$4999.00</del>
+                            </div>
+                            <div class="product-btn-class">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== Review-Section -->
+
+    <div class="review-section">
+        <div class="container text-center">
+            <div class="reviews-section">
+                <h1>-- Customer Review --</h1>
+                <div class="swiper mySwiper-review">
+                    <div class="swiper-wrapper">
+
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide">
+                            <div class="reviews-card">
+                                <img src="./assets/imgs/Girl-customer.jpg" alt="Girluser">
+                                <div>
+                                    <h3>Ava Joshi</h3>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star-half"></i>
+                                    </div>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                                        incididunt
+                                        ut labore.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide">
+                            <div class="reviews-card">
+                                <img src="./assets/imgs/boy-customer.jpg" alt="boyuser">
+                                <div>
+                                    <h3>Otis Bisnoy</h3>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                                        incididunt
+                                        ut labore.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="swiper-slide">
+                            <div class="reviews-card">
+                                <img src="./assets/imgs/Girl-customer1.jpg" alt="girluser2">
+                                <div>
+                                    <h3>Oliviyaa Jeson</h3>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star-half"></i>
+                                    </div>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                                        incididunt
+                                        ut labore.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <!-- Pagination -->
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===========================   Fotter-part   ============== -->
+
+    <footer class="slick-fotter">
+        <div class="container">
+
+            <div class="row py-5 g-3">
+
+                <div class="col-lg-5 fotter-left">
+                    <h2>Slick</h2>
+                    <p>Lorem ipsum Dolor Sit Amet, Consectetur Adipiscing Elit, <br> Sed Do Eiusmod Tempor Incididunt Ut
+                        <br>
+                        Labore Et Dolore Magna Alique.
+                    </p>
+                    <div class="d-flex fotter-icons">
+                        <a href="javascript:void(0)"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="javascript:void(0)"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 fotter-center">
+                    <div class="position-relative w-75 fotter-cen-class">
+                        <p class="fs-4 text-white">Subscribe for news latter</p>
+                        <input type="email" name="email" class="input-fotter" placeholder="Enter Email...">
+                        <button class="fotter-btn fw-bold">SUBSCRIBE</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 fotter-right text-white">
+                    <p class="fs-4">Quick Links</p>
+                    <ul>
+                        <li><a href="javascript:void(0)">Home</a></li>
+                        <li><a href="javascript:void(0)">Shop</a></li>
+                        <li><a href="javascript:void(0)">Category</a></li>
+                        <li><a href="javascript:void(0)">Contact</a></li>
+                        <li><a href="javascript:void(0)">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="text-center sub-fotter text-white">
+                    <hr>
+                    <p>www.slick.com©all right reserve</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./assets/js/custom.js"></script>
+</body>
+
+</html>
